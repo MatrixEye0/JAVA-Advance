@@ -1,5 +1,6 @@
 import java.util.ArrayDeque;
 import java.util.Deque;
+import java.util.Scanner;
 
 class LongestValidparenthesis {
     public int longestValidParentheses(String s) {
@@ -21,5 +22,14 @@ class LongestValidparenthesis {
             }
         }
         return maxLen;
+    }
+    public static void main(String[] args) {
+        LongestValidparenthesis solution = new LongestValidparenthesis();
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a string of parentheses: ");
+        String testString = scanner.nextLine();
+
+        int result = solution.longestValidParentheses(testString);
+        System.out.println("Longest valid parentheses length: " + result);
     }
 }
