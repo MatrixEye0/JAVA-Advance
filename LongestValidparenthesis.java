@@ -1,6 +1,6 @@
 import java.util.ArrayDeque;
 import java.util.Deque;
-import java.util.Scanner;
+import java.util.Scanner; // import i keyword  java.util is package and util is subpackage that contains the Scanner class, which is used for reading input from various sources, including user input from the console. The Scanner class provides methods to read different types of data, such as strings, integers, and more. In this code snippet, it is used to read a string of parentheses from the user.
 
 class LongestValidparenthesis {
     public int longestValidParentheses(String s) {
