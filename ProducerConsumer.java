@@ -42,7 +42,7 @@ public class ProducerConsumer {
         // Producer thread
         Thread producer = new Thread(() -> {
             try {
-                for (int i = 1; i <= 5; i++) {
+                for (int i = 1; i <= 9; i++) {
                     buffer.produce(i);
                 }
             } catch (InterruptedException e) {
@@ -53,7 +53,7 @@ public class ProducerConsumer {
         // Consumer thread
         Thread consumer = new Thread(() -> {
             try {
-                for (int i = 1; i <= 5; i++) {
+                for (int i = 1; i <= 10; i++) {
                     buffer.consume();
                 }
             } catch (InterruptedException e) {
