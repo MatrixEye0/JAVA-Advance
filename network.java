@@ -8,5 +8,7 @@ public class network {
         System.out.println("Host Name: " + ip.getHostName());
 
         System.out.println("IP Address: " + ip.getHostAddress());
+        System.out.println("IP Address: " + ip.getAllByName());
+
     }
 }
