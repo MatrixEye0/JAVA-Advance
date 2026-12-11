@@ -10,7 +10,6 @@ class Square {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter Side of Square : ");
-
         Square obj = new Square();
         obj.side = sc.nextInt(); 
         obj.area();
