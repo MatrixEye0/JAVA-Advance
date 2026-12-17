@@ -24,7 +24,7 @@ class SharedBuffer {
             wait();
         }
 
-        System.out.println("Consumed: " + data);
+        System.out.println("Consumed:" + data);
         available = false;
 
         notifyAll();
@@ -42,7 +42,7 @@ public class ProducerConsumer {
         // Producer thread
         Thread producer = new Thread(() -> {
             try {
-                for (int i = 1; i <= 9; i++) {
+                for (int i = 1; i <= 10; i++) {
                     buffer.produce(i);
                 }
             } catch (InterruptedException e) {
