@@ -7,10 +7,10 @@ public class anonmous {
         // Declaring and instantiating an anonymous class
         Greeting englishGreeting = new Greeting() {
             public void sayHello() {
-                System.out.println("Hello!");
+                System.out.println("kya hal hai");
             }
         };
 
-        englishGreeting.sayHello(); // Output: Hello!
+        englishGreeting.sayHello(); 
     }
 }
