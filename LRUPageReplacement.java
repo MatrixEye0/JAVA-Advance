@@ -38,7 +38,7 @@ public class LRUPageReplacement {
                 // Add it as most recently used
                 frames.add(page);
 
-                System.out.println(page + " -> HIT  " + frames);
+                System.out.println(page + " HIT  " + frames);
 
             } else {
 
@@ -52,7 +52,7 @@ public class LRUPageReplacement {
                 // Add new page
                 frames.add(page);
 
-                System.out.println(page + " -> FAULT " + frames);
+                System.out.println(page + " FAULT " + frames);
             }
         }
 
