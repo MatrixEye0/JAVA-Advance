@@ -5,8 +5,7 @@ class SharedBuffer {
     private boolean available = false;
 
     // Producer method
-    synchronized void produce(int value)
-            throws InterruptedException {
+    synchronized void produce(int value) throws InterruptedException {
 
         while (available) {
             wait();
@@ -21,8 +20,7 @@ class SharedBuffer {
     }
 
     // Consumer method
-    synchronized void consume()
-            throws InterruptedException {
+    synchronized void consume() throws InterruptedException {
 
         while (!available) {
             wait();
