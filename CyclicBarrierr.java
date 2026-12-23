@@ -5,12 +5,7 @@ public class CyclicBarrierr {
 
     public static void main(String[] args) {
 
-        CyclicBarrier barrier = new CyclicBarrier(
-            3,
-            () -> System.out.println(
-                "\nAll players completed the round!\n"
-            )
-        );
+        CyclicBarrier barrier = new CyclicBarrier(3, () -> System.out.println("\nAll players completed the round!\n"));
 
         for (int i = 1; i <= 3; i++) {
 
@@ -22,19 +17,11 @@ public class CyclicBarrierr {
 
                     for (int round = 1; round <= 2; round++) {
 
-                        System.out.println(
-                            "Player " + playerId +
-                            " playing round " + round
-                        );
+                        System.out.println( "Player " + playerId + " playing round " + round );
 
-                        Thread.sleep(
-                            (long)(Math.random() * 2000)
-                        );
+                        Thread.sleep((long)(Math.random() * 2000) );
 
-                        System.out.println(
-                            "Player " + playerId +
-                            " reached barrier"
-                        );
+                        System.out.println( "Player " + playerId + " reached barrier" );
 
                         barrier.await();
                     }
