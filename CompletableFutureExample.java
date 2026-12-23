@@ -17,8 +17,8 @@ public class CompletableFutureExample {
                     throw new RuntimeException(e);
                 }
 
-                return 100;
-            });
+                return 81;
+            }).thenApply(result-> result*79); // yaha is keyword ki help se chaining kar sakte hai, aur result ko modify kar sakte hai
 
         System.out.println("Main thread working...");
 
