@@ -1,0 +1,68 @@
+// It stores data in Key-Value pairs and uses hashing to achieve fast insertion, searching, and deletion.
+
+// 2. Duplicate keys are not allowed.
+// 3. Duplicate values are allowed.
+// 4. Allows one null key.
+// 5. Allows multiple null values.
+// 6. Does not maintain insertion order.
+// 7. It is not synchronized (not thread-safe).
+// 8. Provides average O(1) time complexity for basic operations.
+// 9. Implements the Map interface.
+// 10. Uses hashing internally.
+
+// 1. Calculates the hash.
+// 2. Finds the bucket index.
+// 3. Compares keys using equals().
+// 4. Returns the corresponding value.
+// A hash collision occurs when two different keys are assigned the same bucket index.
+
+// Capacity: Number of buckets in the internal HashMap array.
+// Load Factor: Determines how full the HashMap can become before resizing.
+// threshold = capacity x load factor. When the number of entries exceeds the threshold, HashMap resizes.
+
+hashCode()
+- Generates an integer hash code for an object.
+- Helps determine the bucket.
+- Defined in the Object class.
+equals()
+- Compares two objects for logical equality.
+- Helps identify whether an existing key matches the searched key.
+
+class Student {
+
+    int id;
+    Student(int id) {
+        this.id = id;
+    }
+
+    @Override
+    public int hashCode() {
+        return Integer.hashCode(id);
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+
+        if (this == obj)
+            return true;
+
+        if (!(obj instanceof Student))
+            return false;
+
+        Student s = (Student) obj;
+
+        return this.id == s.id;
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        HashMap<Student, String> map = new HashMap<>();
+
+        map.put(new Student(101), "Jagjit");
+
+        System.out.println(map.get(new Student(101)));
+    }
+}
