@@ -28,6 +28,10 @@ equals()
 - Compares two objects for logical equality.
 - Helps identify whether an existing key matches the searched key.
 
+HashMap uses two data structures to handle collisions:
+1. LinkedList – Initially stores multiple entries in the same bucket.
+2. Red-Black Tree – Used when a bucket becomes sufficiently crowded.
+
 class Student {
 
     int id;
