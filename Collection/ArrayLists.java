@@ -11,7 +11,7 @@ public class ArrayLists {
     public static void main(String[] args) {
 
         // =========================================
-        // 1. CREATING AN ARRAYLIST
+        // 1. CREATING AN ARRAYLIST -> not thread safe 2 thread accessing at same time but this solve in vector ( vector only handle one lock for multiple thread we need user definr lock)
         // =========================================
 
         // Empty ArrayList -> default capacity 10 
