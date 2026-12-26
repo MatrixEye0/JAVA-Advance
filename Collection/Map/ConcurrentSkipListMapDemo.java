@@ -49,3 +49,9 @@ public class ConcurrentSkipListMapDemo {
 // Basic operations	                              O(log n)	       O(1) average	         O(log n) expected
 // Concurrent access External synchronization     needed	       Supported	         Supported
 // NavigableMap	                                  Yes	           No	                 Yes
+
+// - TreeMap: Sorted data without concurrent access.
+// - ConcurrentHashMap: Fast concurrent key-value access without sorted ordering.
+// - ConcurrentSkipListMap: Concurrent access with sorted ordering and navigation operations.
+
+// Because ConcurrentSkipListMap implements NavigableMap, it supports methods similar to TreeMap.
