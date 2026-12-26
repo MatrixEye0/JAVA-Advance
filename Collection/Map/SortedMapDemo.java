@@ -1,4 +1,30 @@
-// 
+// SortedMap is an interface in Java Collection Framework that stores key-value pairs in sorted order of keys.
+// It belongs to the java.util package.
+
+// The default implementation is TreeMap.
+// A normal HashMap does not guarantee sorted key order.
+// But a TreeMap sorts the keys automatically.
+
+// hierarchy of SortedMap interface is as follows:
+//              Map (Interface)
+//                   |
+//               SortedMap
+//                   |
+//              NavigableMap
+//                   |
+//                TreeMap
+
+// 4. Important methods of SortedMap
+// Method	Purpose
+// firstKey()	Returns smallest key
+// lastKey()	Returns largest key
+// headMap(key)	Returns keys smaller than given key
+// tailMap(key)	Returns keys greater than or equal to given key
+// subMap(k1, k2)	Returns keys from k1 inclusive to k2 exclusive
+// comparator()	Returns comparator used for sorting, or null for natural ordering
+// put()	Inserts key-value pair
+// get()	Retrieves value
+// remove()	Removes entry
 
 import java.util.*;
 
