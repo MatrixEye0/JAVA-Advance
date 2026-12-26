@@ -1,0 +1,6 @@
+Iterable	                     Iterator
+Interface	                     Interface
+Provides an iterator	         Performs traversal
+Has iterator() method	         Has hasNext() and next()
+Supports enhanced for loop	     Used for manual traversal
+Package: java.lang	             Package: java.util
