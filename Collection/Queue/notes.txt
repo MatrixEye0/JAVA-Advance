@@ -1,0 +1,66 @@
+Iterable (Interface)
+    |
+Collection (Interface)
+    |
+Queue (Interface)
+    |
+    |----------------------|
+    |                      |
+PriorityQueue          Deque
+                           |
+                    ArrayDeque
+                           |
+                       LinkedList
+
+Queue is an interface in the Java Collection Framework that follows the FIFO (First In, First Out) principle
+
+Method	    Description
+add(e)	    Inserts element; throws exception if insertion fails
+offer(e)	Inserts element; returns false if insertion fails
+remove()	Removes front element; throws exception if empty
+poll()	    Removes front element; returns null if empty
+element()	Returns front element; throws exception if empty
+peek()	    Returns front element; returns null if empty
+
+Types of Queue implementations
+A. LinkedList FIFO
+- Implements Queue and Deque.
+- Uses doubly linked nodes.
+- Allows duplicate elements.
+- Allows null elements.
+- Insertion and deletion at ends: O(1).
+
+B. PriorityQueue
+Priority-based
+Unlike a normal Queue, PriorityQueue processes elements according to priority rather than insertion order.
+By default, Java uses a min-heap.
+
+C. ArrayDeque
+- Resizable array implementation.
+- Implements Deque.
+- Allows insertion and removal from both ends.
+- Does not allow null elements.
+- Usually faster than LinkedList for queue and stack operations.
+
+D. ConcurrentLinkedQueue
+- Thread-safe queue.
+- Non-blocking implementation.
+- Uses CAS (Compare-And-Swap).
+- Suitable for concurrent producer-consumer scenarios where blocking is not required.
+- Does not allow null elements.
+
+Why use a Heap?
+-Java uses a binary heap because it efficiently balances insertion and removal operations while providing O(1) access
+to the highest-priority element.
+Java's PriorityQueue uses a Binary Heap internally (by default, a Min-Heap).
+A heap is a complete binary tree that follows a specific ordering property. 
+Min-Heap: Parent is always smaller than or equal to its children.
+Max-Heap: Parent is always greater than or equal to its children.
+
+PriorityQueue is not thread-safe. - by PriorityBlockingQueue & Synchronization this we make it thread safe. 
+
+Operation	    LinkedList	PriorityQueue	ArrayDeque
+Offer at end	O(1)	    O(log n)	    Amortized O(1)
+Poll front	    O(1)	    O(log n)	    Amortized O(1)
+Peek	        O(1)	    O(1)	        O(1)
+Search	        O(n)	    O(n)	        O(n)
