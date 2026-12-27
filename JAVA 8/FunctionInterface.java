@@ -8,13 +8,13 @@
 
 // BiFunction is a functional interface that accepts two input arguments and returns one output.
 
-// Real-world requirement	Interface
-// Print employee details	Consumer
-// Generate OTP or ID	Supplier
-// Print employee name + salary	BiConsumer
-// Add two numbers and return result	BiFunction
-// Filter products by price	Predicate
-// Convert product name to uppercase	Function
+// Real-world requirement	               Interface
+// Print employee details	               Consumer
+// Generate OTP or ID	                   Supplier
+// Print employee name + salary	           BiConsumer
+// Add two numbers and return result	   BiFunction
+// Filter products by price	               Predicate
+// Convert product name to uppercase	   Function
 
 import java.util.*;
 import java.util.function.*;
