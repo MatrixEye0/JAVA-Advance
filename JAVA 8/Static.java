@@ -37,7 +37,10 @@ public class Static {
         // Static methods cannot be overridden.
         // Static methods can have a body.
         // Static methods can access only interface static members directly.
-        
+
+        // . Can static methods access default methods directly?
+        //   No, because default methods are instance methods.
+
         Payment.validateTransaction();
     }
 }
