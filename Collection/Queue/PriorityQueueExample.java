@@ -15,4 +15,4 @@ public class PriorityQueueExample {
             System.out.println(pq.poll());
         }
     }
-}
+}//min heap->  meaning the smallest element has the highest priority.
