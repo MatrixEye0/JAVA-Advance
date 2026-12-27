@@ -4,6 +4,8 @@
 //     void accept(T t);
 // } - T = Input data type. - accept() = Performs an operation. - Return type = void.
 
+// BiConsumer is a functional interface that accepts two input arguments and performs an operation without returning any result.
+
 import java.util.function.Consumer;
 
 public class Consumerr {
