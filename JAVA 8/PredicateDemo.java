@@ -99,3 +99,5 @@ public class PredicateDemo {
        
     }
 }
+// Predicate is useful when you want to represent a condition as an object 
+// and pass that condition to another method, reuse it, or combine it with other conditions. like and() or() negate() isEqual() methods.
