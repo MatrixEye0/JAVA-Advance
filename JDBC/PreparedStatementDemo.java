@@ -5,6 +5,7 @@
 // - Parameters easily pass kar sakte hain.
 // - Repeated executions mein performance benefits ho sakte hain.
 // - Cleaner and maintainable code.
+//PreparedStatement separates SQL code from parameter values.
 
 import java.sql.*;
 
