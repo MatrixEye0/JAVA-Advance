@@ -1,0 +1,1 @@
+: Multiple SQL operations ko ek single logical unit ke roop mein execute karna.
