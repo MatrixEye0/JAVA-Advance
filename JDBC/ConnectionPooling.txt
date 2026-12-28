@@ -1,0 +1,13 @@
+JDBC Connection Pooling
+Suppose tumhari application par 1,000 users simultaneously request bhej rahe hain.
+Har request par naya database connection create aur close karna expensive ho sakta hai.
+Connection Pooling: Pre-created database connections ka collection maintain karta hai, jisse connections reuse kiye ja sakte hain.
+
+popular pooling - HikariCP(spring boot) - Apache DBCP - C3P0
+
+JDBC execption handling method
+Method	           Purpose
+getMessage()	   Error description
+getSQLState()	   SQL error state
+getErrorCode()	   Database-specific error code
+printStackTrace()  Complete error details
