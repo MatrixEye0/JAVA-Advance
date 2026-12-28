@@ -1,0 +1,24 @@
+JDBC Java ki ek API hai jo Java application ko database ke saath connect aur communicate karne ki facility provide karti hai.
+JDBC ek standard interface provide karta hai jiske through Java database ke saath communicate kar sakta hai.
+
+JDBC Architecture
+JDBC architecture ke 2 important components hain:-
+A. JDBC API -> Java ke built-in interfaces aur classes ka collection hai.
+
+Interface / Class	     Purpose
+Driver	                 Database driver
+DriverManager	         Connection establish
+Connection	             Database connection
+Statement	             SQL execute
+PreparedStatement	     Parameterized SQL
+CallableStatement	     Stored procedures
+ResultSet	             Query results
+SQLException	         Database errors
+
+B.JDBC driver -> Java application aur database ke beech translator ki tarah kaam karta hai. - MySQL JDBC Driver , - PostgreSQL JDBC Driver ,- Oracle JDBC Driver
+
+Types of JDBC Drivers:-
+1. JDBC-ODBC Bridge Driver -> Translates JDBC calls into ODBC calls using native libraries. Platform-dependent, slower due to extra translation, and obsolete (the JDK's bundled bridge was removed in Java 8)
+2. Native API Driver -> Converts JDBC calls into database-specific native client API calls (e.g., OCI-style native bindings). Faster than Type 1, but tied to OS and vendor client libraries.
+3. Network Protocol Driver -> Uses a pure Java client driver that talks to a middle-tier server over a database-independent protocol; the middleware translates requests to the target DBMS. Good for centralized/multi-database routing, but adds middleware overhead. platform independent
+4. Thin Driver -> converts JDBC calls directly into the database's native network protocol. It is entirely written in Java and does not require native libraries or middleware. Supports platform independence.
