@@ -54,3 +54,63 @@ getObject()	       Generic object retrieve
 absolute()	       Specific row par move
 beforeFirst()	   Cursor first row se pehle
 afterLast()	       Cursor last row ke baad
+
+
+CallableStatement JDBC ka ek interface hai jiska use Java application se database ke Stored Procedures aur Stored Functions ko execute karne ke liye hota hai.
+
+Simple language mein:
+- Statement → Normal SQL queries execute karta hai.
+- PreparedStatement → Parameterized SQL queries execute karta hai.
+- CallableStatement → Stored procedures call karta hai.
+1. What is Stored Procedure?
+Stored Procedure SQL statements ka ek group hota hai jo database ke andar save hota hai aur jab zarurat ho tab execute kiya ja sakta hai.
+
+Real-life example:
+
+Suppose tum banking application bana rahe ho. Tumhe account balance check karna hai.
+
+Without Stored Procedure:
+- Java mein SQL query likhoge.
+- Database query execute karega.
+- Result Java ko return karega.
+With Stored Procedure:
+- SQL logic database mein pehle se stored rahega.
+- Java sirf procedure call karega.
+- Database result return karega.
+
+Types of Parameters for procedure in callable 
+Stored Procedure mein 3 types ke parameters hote hain.
+Parameter	    Meaning	                                 Example
+IN	            Java se database ko value bhejna	     Student ID
+OUT	            Database se Java ko value return karna	 Student name
+INOUT	        Value send bhi aur return bhi	         Account balance
+
+create stored procedure 
+DELIMITER //
+
+CREATE PROCEDURE getStudent(IN studentId INT) // in parametre like this we use OUT and INOUT also
+BEGIN
+
+    SELECT * FROM students
+    WHERE id = studentId;
+
+END //
+
+DELIMITER ;
+
+OUT procedure 
+DELIMITER //
+
+CREATE PROCEDURE getStudentName(
+    IN studentId INT,
+    OUT studentName VARCHAR(100)
+)
+BEGIN
+
+    SELECT name INTO studentName
+    FROM students
+    WHERE id = studentId;
+
+END //
+
+DELIMITER ;
