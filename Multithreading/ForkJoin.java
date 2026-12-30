@@ -66,3 +66,9 @@ public class ForkJoin {
         pool.shutdown();
     }
 }
+
+
+// - ForkJoinPool manages multiple worker threads.
+// - It is designed for parallel task execution.
+// - It uses work stealing to balance workload.
+// - By default, parallelism is based on available processors.
