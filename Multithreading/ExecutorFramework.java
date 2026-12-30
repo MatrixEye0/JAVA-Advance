@@ -18,3 +18,9 @@ class ExecutorFramework {
         executor.shutdown();
     }
 }
+
+// Executor is the root interface of the Executor Framework.
+// Executor Framework is a Java concurrency API that separates:
+// - Task: What work needs to be performed?
+// - Thread: Who performs the work?
+// - Executor: Who manages and executes the work?
